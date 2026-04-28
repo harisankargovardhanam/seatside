@@ -1,0 +1,37 @@
+[build-system]
+requires = ["hatchling>=1.26"]
+build-backend = "hatchling.build"
+
+[project]
+name = "seatside"
+version = "0.1.0"
+authors = [
+    { name = "Hari" },
+]
+description = "Find the best window seat side to watch a sunrise or sunset on any flight."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+dependencies = [
+    "airportsdata>=20250909",
+    "astral>=3.2",
+    "geographiclib>=2.1",
+    "polyline>=2.0.4",
+    "pydantic>=2.0",
+]
+
+[project.optional-dependencies]
+server = [
+    "fastapi>=0.124",
+    "uvicorn>=0.38",
+    "gunicorn>=23.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/your-org/seatside"
+Issues = "https://github.com/your-org/seatside/issues"
